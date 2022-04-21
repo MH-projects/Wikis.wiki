@@ -54,3 +54,8 @@ completable
         Log.d("RX", "Error: ${it.message}")
 })
 ```
+
+### CompositeDisposable
+    
+
+

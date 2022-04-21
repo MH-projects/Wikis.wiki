@@ -9,8 +9,9 @@
 2. Proxy Settings.
 
        Port: 8888
-       Enabled: Support HTTP/2
-                Enabled transparent HTTP proxying
+
+- [x] Support HTTP/2
+- [x] Enabled transparent HTTP proxying
 
 <p align="center"><img src="https://github.com/MH-projects/Wikis/blob/main/charles_2.png"></p>
 
@@ -37,6 +38,9 @@
 6. Configure API Rewrites.
 
        Tools → Rewrite
-       Enable rewrite and add files.
+
+- [x] Enable rewrite 
+
+and add files.
 
 <p align="center"><img src="https://github.com/MH-projects/Wikis/blob/main/charles_7.png"></p>

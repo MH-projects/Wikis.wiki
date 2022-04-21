@@ -1,5 +1,3 @@
-# RX
-
 | Syntax      | Description |
 | ----------- | ----------- |
 | onNext      | Se manda a llamar cuándo emite algo |

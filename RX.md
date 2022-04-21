@@ -33,3 +33,26 @@ singleAdd
         Log.d("RX", "Error: ${it.message}")
 })
 ```
+
+### Completable
+    Solamente emite si acabo sin regresar ningún valor.
+
+```kotlin
+val completable = Completable.create { emitter ->
+    try {
+        Thread.sleep(2_000)
+        emitter.onComplete()
+    } catch (e: Exception) {
+        emitter.onError(Exception("Error interrupted exception"))
+    }
+}
+
+completable
+    .subscribeOn(Schedulers.io())
+    .observeOn(Schedulers.newThread())
+    .subscribe({
+        Log.d("RX", "Process complete")
+    }, {
+        Log.d("RX", "Error: ${it.message}")
+})
+```

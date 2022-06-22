@@ -25,3 +25,11 @@ _By: Manuel Hidalgo_
      </tr>
   </tbody>
 </table>
+
+***
+
+https://www.atlassian.com/es/git/tutorials/comparing-workflows/gitflow-workflow
+
+git flow init
+
+Creación de una rama de fusión 
